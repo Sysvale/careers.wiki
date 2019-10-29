@@ -1,6 +1,5 @@
-# Atas de Reunião
-## 
-
+* [19/10/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#19102019) 
+* [29/10/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#29102019)
 ***
 
 ## 19/10/2019
