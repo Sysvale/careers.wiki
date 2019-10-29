@@ -42,5 +42,5 @@
   * [Medium](https://github.com/Gabrielr2508/awesome-career-paths#medium);
   * [Songkick](https://github.com/Gabrielr2508/awesome-career-paths#songkick);
   * [Developer Growth Framework - Based Medium](https://www.tamarabuckland.co.nz/blog/2018/5/6/developer-growth-framework);
-* Os membros da comissão deverão ler obrigatóriamente até o próximo encontro um artigo extra, além dos supracitados. O artigo pode ser escolhido pelo membro da comissão desde que outro membro não o tenha escolhido e informado nesta [issue]();
+* Os membros da comissão deverão ler obrigatóriamente até o próximo encontro um artigo extra, além dos supracitados. O artigo pode ser escolhido pelo membro da comissão desde que outro membro não o tenha escolhido e informado nesta [issue](https://github.com/Gabrielr2508/careers/issues/1);
 * O próximo encontro da comissão será dia 04/11/2019.
