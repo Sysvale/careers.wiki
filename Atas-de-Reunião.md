@@ -1,0 +1,47 @@
+# Atas de Reunião
+## 
+
+***
+
+## 19/10/2019
+
+### Pauta
+
+* Apresentação de discussão sobre modelos, _frameworks_ e planos de carreiras;
+* Formação da comissão de planos de carreira;
+
+### Deliberações
+
+* Fica criada a comissão de planos de carreira. Sendo esta composta por:
+  * Eugênio Marques;
+  * Gabriel Gomes;
+  * Geidson Benício;
+  * Carlos Eduardo;
+  * Rafael Dias;
+
+* Dia 09/10/2019 deverá ser apresentado uma proposta inicial do plano para que o time possa opinar.
+
+***
+
+## 29/10/2019
+
+### Pauta
+
+* Discussão dos próximos passo da comissão;
+* Definição do próximo encontro;
+
+### Constatações
+
+* A comissão constata que o planejamento estratégico, bem como os valores da empresa são de suma importância para a elaboração dos planos de carreira;
+* A comissão constata que em sua composição deverão ter membros representantes do administrativo da empresa;
+
+### Deliberações
+
+* Ítalo André se torna membro da comissão como representante dos estagiários;
+* Um repositório deverá ser criado na organização da Sysvale no GitHub para concentrar e divulgar as informações do processo de criação e implementação dos planos de carreira;
+* Os membros da comissão deverão ler obrigatoriamente até o próximo encontro os seguintes artigos disponíveis no material de apoio:
+  * [Medium](https://github.com/Gabrielr2508/awesome-career-paths#medium);
+  * [Songkick](https://github.com/Gabrielr2508/awesome-career-paths#songkick);
+  * [Developer Growth Framework - Based Medium](https://www.tamarabuckland.co.nz/blog/2018/5/6/developer-growth-framework);
+* Os membros da comissão deverão ler obrigatóriamente até o próximo encontro um artigo extra, além dos supracitados. O artigo pode ser escolhido pelo membro da comissão desde que outro membro não o tenha escolhido e informado nesta [issue]();
+* O próximo encontro da comissão será dia 04/11/2019.
