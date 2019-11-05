@@ -1,5 +1,6 @@
 * [19/10/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#19102019) 
 * [29/10/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#29102019)
+* [04/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#04112019)
 ***
 
 ## 19/10/2019
@@ -18,7 +19,7 @@
   * Carlos Eduardo;
   * Rafael Dias;
 
-* Dia 09/10/2019 deverá ser apresentado uma proposta inicial do plano para que o time possa opinar.
+* Dia 09/11/2019 deverá ser apresentado uma proposta inicial do plano para que o time possa opinar.
 
 ***
 
@@ -44,3 +45,20 @@
   * [Developer Growth Framework - Based Medium](https://www.tamarabuckland.co.nz/blog/2018/5/6/developer-growth-framework);
 * Os membros da comissão deverão ler obrigatóriamente até o próximo encontro um artigo extra, além dos supracitados. O artigo pode ser escolhido pelo membro da comissão desde que outro membro não o tenha escolhido e informado nesta [issue](https://github.com/Gabrielr2508/careers/issues/1);
 * O próximo encontro da comissão será dia 04/11/2019.
+
+***
+
+## 04/11/2019
+
+### Pauta
+
+* Discussão sobre os modelos, _frameworks_ cuja leitura foi proposta na última reunião;
+* Definição da data da próxima reunião;
+
+### Deliberações
+
+* Pâmela Horrana, Isabela Tito e Marina de Paula passam a fazer parte da comissão;
+* A comissão recomenda, para os membros, a leitura dos artigos do Medium e do Buffer obrigatoriamente até a próxima reunião;
+* Dia 07/11/2019 às 16:00h será a próxima reunião.
+
+***
