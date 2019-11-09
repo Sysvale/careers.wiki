@@ -1,6 +1,7 @@
 * [19/10/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#19102019) 
 * [29/10/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#29102019)
 * [04/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#04112019)
+* [07/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#07112019)
 ***
 
 ## 19/10/2019
@@ -60,5 +61,25 @@
 * Pâmela Horrana, Isabela Tito e Marina de Paula passam a fazer parte da comissão;
 * A comissão recomenda, para os membros, a leitura dos artigos do Medium e do Buffer obrigatoriamente até a próxima reunião;
 * Dia 07/11/2019 às 16:00h será a próxima reunião.
+
+***
+
+## 07/11/2019
+
+### Pauta
+
+* Discussão sobre os modelos, _frameworks_ do Medium e do Buffer, e o quanto e como se encaixam na realidade da Sysvale;
+* Definição do que deverá ser apresentado na reunião do sábado (09/11/2019);
+
+### Deliberações
+
+* Isabela Tito e Italo André se desligaram da comissão;
+* Os membros da comissão concordam que o framework do Medium servirá de base para a construção do plano de carreira da Sysvale, sobretudo pelos seuguintes pontos:
+    * Possibilidade de crescimento em diferentes áreas;
+    * Possibilidade de crescimento vertical e horizontal;
+    * Flexibilidade e facilidade de adaptação;
+    * Clareza na documentação;
+* A comissão resolve que na reunião do sábado será apresentada uma visão geral do framework do Medium e um resumo das reuniões já realizadas e suas deliberações, com o objetivo de coletar feedback do time e construir nosso framework em conjunto;
+* Dia 09/11/2019 às 09:00h será a próxima reunião.
 
 ***
