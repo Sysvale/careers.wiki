@@ -2,6 +2,7 @@
 * [29/10/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#29102019)
 * [04/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#04112019)
 * [07/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#07112019)
+* [14/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#14112019)
 ***
 
 ## 19/10/2019
@@ -81,5 +82,20 @@
     * Clareza na documentação;
 * A comissão resolve que na reunião do sábado será apresentada uma visão geral do framework do Medium e um resumo das reuniões já realizadas e suas deliberações, com o objetivo de coletar feedback do time e construir nosso framework em conjunto;
 * Dia 09/11/2019 às 09:00h será a próxima reunião.
+
+***
+
+## 14/11/2019
+
+### Pauta
+
+* Discussão sobre os feedbacks apresentados durante a apresentação da visão geral do framework do Medium no sábado (07/11/19);
+* Apresentação, para os novos membros integrantes da comissão, do progresso realizado na construção do plano de carreira da Sysvale;
+
+### Deliberações
+
+* Lucas Nascimento, Pamella Horrana e Laíse Silva se tornam membros da comissão como representantes dos estagiários e do corpo administrativo, respectivamente
+* A comissão recomenda, para os membros, a leitura do material do Chiavenato sobre gestão de pessoas que foi recomendado por Marina para a próxima reunião;
+* Fica definido que as reuniões ocorrerão às sextas-feiras às 16h.
 
 ***
