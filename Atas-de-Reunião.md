@@ -89,7 +89,7 @@
 
 ### Pauta
 
-* Discussão sobre os feedbacks apresentados durante a apresentação da visão geral do framework do Medium no sábado (07/11/19);
+* Discussão sobre os feedbacks apresentados durante a apresentação da visão geral do framework do Medium no sábado (09/11/19);
 * Apresentação, para os novos membros integrantes da comissão, do progresso realizado na construção do plano de carreira da Sysvale;
 
 ### Deliberações
