@@ -3,6 +3,7 @@
 * [04/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#04112019)
 * [07/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#07112019)
 * [14/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#14112019)
+* [27/02/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#14112019)
 ***
 
 ## 19/10/2019
@@ -98,4 +99,37 @@
 * A comissão recomenda, para os membros, a leitura do material do Chiavenato sobre gestão de pessoas que foi recomendado por Marina para a próxima reunião;
 * Fica definido que as reuniões ocorrerão às sextas-feiras às 16h.
 
+***
+
+## 27/02/2019
+
+### Pauta
+
+* Discussão sobre quais Paths do plano de carreira do medium são aplicáveis à realidade da Sysvale;
+* Discussão sobre forks do framework do medium e sobre como eles podem ser úteis para a construção do nosso FrameWork;
+
+### Deliberações
+
+* Ficou definido que os Paths do FrameWork da Sysvale serão:
+* (Hard skills)
+  - Front-end
+  - Back-end
+  - Dados
+  - UX
+  - UI
+  - Gerenciamento de projetos
+  - Gerenciamento de pessoas / times
+* (Soft skills)
+  - Comunicação
+  - Boas práticas
+  - Iniciativa
+  - Desenvolvimento de carreira
+  - Bem-estar
+  - Mentoria
+  - Comunidade
+* Ficou deliberada a análise de forks do framework do Medium para analisar como eles podem contribuir para a construção do nosso.
+* Forks:
+  - [Skookum FrameWork](https://growth.skookum.com/#0,0,0,0,0,0,0,0,0,0,0,0,0,0,,Development)
+  - [Liferay FrameWork](https://path.liferay.design/#0,1,1,1,1,5,5,5,5,0,%5BEnter%20Name%5D,Principal%20Product%20Designer)
+  - [InfinityWorks FrameWork](http://radar.career.infinityworks.com/#5,5,5,5,5,5,,)
 ***
