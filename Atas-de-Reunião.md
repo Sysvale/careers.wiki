@@ -112,7 +112,7 @@
   - Marina de Paula
   - Rafael Gonçalves Dias
 * Foram definidas as carreiras e CBOs para cada uma delas, sistema de progressão e proposta de salário base para todos os funcionários ([Esboço do plano de cargos e salários](https://www.figma.com/file/wftqvmpgia5Kh6bu2PXQeN/Diagrama-plano-de-carreira-(Copy)?node-id=0%3A1))
-* Foi iniciada a tradução e adaptação do Framework do Medium ([Framework de carreiras da Sysvale])(https://docs.google.com/spreadsheets/d/1vJmzXCVPa09MtoQH1GiZRZ6u81RKP6kuYIjpOvSK4tI/edit#gid=2049640133)
+* Foi iniciada a tradução e adaptação do Framework do Medium [(Framework de carreiras da sysvale)](https://docs.google.com/spreadsheets/d/1vJmzXCVPa09MtoQH1GiZRZ6u81RKP6kuYIjpOvSK4tI/edit#gid=2049640133)
 ***
 
 ## 27/02/2019
