@@ -3,7 +3,8 @@
 * [04/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#04112019)
 * [07/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#07112019)
 * [14/11/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#14112019)
-* [27/02/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#14112019)
+* [15/11/2019 - 26/02/2020](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#15112019---26022020)
+* [27/02/2019](https://github.com/Gabrielr2508/careers/wiki/Atas-de-Reuni%C3%A3o#27022019)
 ***
 
 ## 19/10/2019
@@ -99,6 +100,19 @@
 * A comissão recomenda, para os membros, a leitura do material do Chiavenato sobre gestão de pessoas que foi recomendado por Marina para a próxima reunião;
 * Fica definido que as reuniões ocorrerão às sextas-feiras às 16h.
 
+***
+
+## 15/11/2019 - 26/02/2020
+
+### Atualizações
+
+* Ficou definido que as reuniões da comissão do plano de carreira acontecerão todos os dias das 15h às 17h;
+* Os novos integrantes da comissão do plano de carreira passam a ser:
+  - Gabriel Rafael Gomes
+  - Marina de Paula
+  - Rafael Gonçalves Dias
+* Foram definidas as carreiras e CBOs para cada uma delas, sistema de progressão e proposta de salário base para todos os funcionários ([Esboço do plano de cargos e salários](https://www.figma.com/file/wftqvmpgia5Kh6bu2PXQeN/Diagrama-plano-de-carreira-(Copy)?node-id=0%3A1))
+* Foi iniciada a tradução e adaptação do Framework do Medium ([Framework de carreiras da Sysvale])(https://docs.google.com/spreadsheets/d/1vJmzXCVPa09MtoQH1GiZRZ6u81RKP6kuYIjpOvSK4tI/edit#gid=2049640133)
 ***
 
 ## 27/02/2019
